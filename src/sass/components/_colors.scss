@@ -1,0 +1,137 @@
+:root {
+  color-scheme: light;
+
+  --color-primary-light: #2a3990;
+  --color-primary-dark: #6199ff;
+  --color-primary: var(--color-primary-light);
+  --color-heading-deep: #162476;
+  --color-heading-grad-end: #2b3a90;
+
+  --bg-page: #eee;
+  --bg-dot: rgb(0 0 0 / 20%);
+  --bg-work-dot: #eee;
+
+  --surface-sidebar: linear-gradient(#f5f5f5 0%, #eee 100%);
+  --surface-panel: #fff;
+  --surface-tile: linear-gradient(164.72deg, #fff 0%, #f5f5f5 100%);
+  --surface-control: #fff;
+  --surface-card: linear-gradient(#fff, #f7f7f7);
+  --surface-work-card: linear-gradient(#fff 0%, #f5f5f5 100%);
+  --surface-input: #f5f5f5;
+  --surface-tag: #fff;
+  --surface-image: #f5f5f5;
+  --surface-breadcrumbs: rgb(255 255 255 / 95%);
+  --surface-caption: #f7f7f7;
+  --surface-modal: #fff;
+  --surface-modal-body: #eee;
+  --backdrop-modal: rgb(221 221 221 / 90%);
+  --surface-skeleton-from: #f5f5f5;
+  --surface-skeleton-mid: #ececec;
+
+  --text-strong: #333;
+  --text-intro: #444;
+  --text-body: #555;
+  --text-secondary: #666;
+  --text-muted: #777;
+  --text-section-heading: var(--color-primary);
+  --text-sub-heading: var(--color-primary);
+  --text-tag: #555;
+
+  --border-card: #ddd;
+  --border-card-right: #eee;
+  --border-divider: #ccc;
+  --border-subtle: #eee;
+  --border-list-item: #ccc;
+  --border-tag: #f5f5f5 #eee #eee #f5f5f5;
+  --border-spinner: #ccc;
+  --breadcrumb-sep: #ddd;
+
+  --shadow-card: 0 64px 80px #ccc;
+  --shadow-work-card: 0 64px 40px #ccc;
+  --shadow-panel: 0 32px 48px #22222229;
+  --shadow-home-panel: 0 32px 24px #2222221f;
+  --shadow-tile: 0 1px 2px #0000001f;
+  --shadow-control: 0 1px 2px #00000014;
+  --shadow-control-hover: 0 3px 8px #0000002e;
+  --shadow-breadcrumbs: 0 16px 24px #fff;
+  --shadow-inset-card: inset 0 0 32px #00000008;
+  --shadow-work-item: inset 12px 12px 32px #0000000a;
+  --shadow-work-item-hover: inset 12px 12px 32px #00000014;
+  --shadow-work-image-hover: drop-shadow(0 8px 12px rgb(0 0 0 / 55%));
+  --shadow-modal: 0 8px 32px rgb(0 0 0 / 15%);
+  --shadow-modal-edge: rgb(0 0 0 / 25%);
+  --shadow-back-to-top:
+    0 3px 8px #00000014,
+    0 0 12px 6px #fff,
+    0 0 24px 12px #fffc;
+  --shadow-back-to-top-hover:
+    0 3px 8px #0000002e,
+    0 0 12px 6px #fff,
+    0 0 24px 12px #fffc;
+  --nav-accent-gradient: linear-gradient(90deg, var(--color-primary), var(--color-primary-dark));
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-primary: var(--color-primary-dark);
+  --color-heading-deep: #fff;
+  --color-heading-grad-end: var(--color-primary-dark);
+
+  --bg-page: #222;
+  --bg-dot: #444;
+  --bg-work-dot: rgb(255 255 255 / 5%);
+
+  --surface-sidebar: linear-gradient(#333, #222);
+  --surface-panel: linear-gradient(#222, #111);
+  --surface-tile: linear-gradient(164.72deg, #292929, #181818);
+  --surface-control: #333;
+  --surface-card: linear-gradient(#333, #222);
+  --surface-work-card: linear-gradient(#333, #222);
+  --surface-input: #333;
+  --surface-tag: #333;
+  --surface-image: #333;
+  --surface-breadcrumbs: rgb(34 34 34 / 95%);
+  --surface-caption: #292929;
+  --surface-modal: #222;
+  --surface-modal-body: linear-gradient(#333, #444);
+  --backdrop-modal: rgb(0 0 0 / 80%);
+  --surface-skeleton-from: #222;
+  --surface-skeleton-mid: #333;
+
+  --text-strong: rgb(255 255 255 / 80%);
+  --text-intro: rgb(255 255 255 / 75%);
+  --text-body: rgb(255 255 255 / 75%);
+  --text-secondary: rgb(255 255 255 / 75%);
+  --text-muted: rgb(255 255 255 / 70%);
+  --text-section-heading: rgb(255 255 255 / 90%);
+  --text-sub-heading: rgb(255 255 255 / 90%);
+  --text-tag: rgb(255 255 255 / 80%);
+
+  --border-card: #444;
+  --border-card-right: color-mix(in srgb, var(--border-card) 80%, black);
+  --border-divider: #444;
+  --border-subtle: #444;
+  --border-list-item: #333;
+  --border-tag: #444;
+  --border-spinner: #444;
+  --breadcrumb-sep: rgb(255 255 255 / 60%);
+
+  --shadow-card: 0 64px 80px rgb(0 0 0 / 60%);
+  --shadow-work-card: 0 64px 40px rgb(0 0 0 / 60%);
+  --shadow-panel: 0 32px 48px rgb(0 0 0 / 50%);
+  --shadow-home-panel: 0 32px 48px rgb(0 0 0 / 50%);
+  --shadow-tile: 0 1px 2px rgb(0 0 0 / 50%);
+  --shadow-control: 0 1px 2px rgb(0 0 0 / 50%);
+  --shadow-control-hover: 0 3px 8px rgb(0 0 0 / 70%);
+  --shadow-breadcrumbs: 0 16px 24px #222;
+  --shadow-inset-card: inset 0 0 32px rgb(0 0 0 / 20%);
+  --shadow-work-item: inset 0 0 32px rgb(0 0 0 / 20%);
+  --shadow-work-item-hover: inset 0 0 32px rgb(0 0 0 / 20%);
+  --shadow-work-image-hover: drop-shadow(0 10px 18px rgb(0 0 0 / 100%));
+  --shadow-modal: 0 8px 32px rgb(0 0 0 / 60%);
+  --shadow-modal-edge: rgb(0 0 0 / 50%);
+  --shadow-back-to-top: none;
+  --shadow-back-to-top-hover: none;
+  --nav-accent-gradient: linear-gradient(90deg, var(--color-primary-dark), var(--color-primary-light));
+}
